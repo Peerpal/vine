@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1008547797033",
+    "project_id": "finovahub-4537e",
+    "storage_bucket": "finovahub-4537e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008547797033:android:9dc055e8ce9b09ecbaa438",
+        "android_client_info": {
+          "package_name": "com.isha.finovahub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1008547797033-329uq3aihdl2pkbu2uqaq8gl9qi18lrb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.isha.finovahub",
+            "certificate_hash": "e1faab72d094a350de93ef16d96299275856a83f"
+          }
+        },
+        {
+          "client_id": "1008547797033-ouhgt6e2v7pdpd6rq53e064pe3pdmluk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDxqVwV8GL-RS2qseowqrFP2UNJ-wXE_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1008547797033-ouhgt6e2v7pdpd6rq53e064pe3pdmluk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
